@@ -1,0 +1,2 @@
+# propertyassignment
+mini  hackthone assignment
